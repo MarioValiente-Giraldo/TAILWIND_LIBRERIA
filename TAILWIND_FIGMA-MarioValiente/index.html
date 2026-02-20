@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Choza del Libro - Inicio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        heading: ['Montserrat', 'sans-serif'],
+                        body:    ['Open Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        'purple-dark':   '#3b2641',
+                        'purple-medium': '#8e73a3',
+                        'purple-light':  '#b099c1',
+                        'green-dark':    '#4a6d41',
+                        'green-light':   '#a4c3a1',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="m-0 font-body bg-purple-light">
+
+    <!-- HEADER -->
+    <header class="bg-purple-dark px-10 py-2 text-white">
+        <div class="flex items-center gap-[30px] justify-between lg:justify-center">
+            <a href="index.html" class="no-underline text-white flex items-center">
+                <h1 class="font-heading text-[1.1rem] tracking-[2px] m-0 uppercase">LA CHOZA DEL LIBRO</h1>
+                <div>
+                    <img src="../HTML_FIGMA-MarioValiente/logo.png"
+                         alt="La Choza del Libro"
+                         class="h-10 w-auto block bg-white p-[2px] rounded ml-[30px]">
+                </div>
+            </a>
+        </div>
+    </header>
+
+    <!-- NAV -->
+    <nav class="bg-purple-medium px-10 py-4 flex flex-col lg:flex-row lg:justify-between lg:items-center lg:gap-5">
+
+        <!-- Checkbox: peer para toggle CSS puro sin JavaScript -->
+        <input type="checkbox" id="menu-check" class="peer hidden">
+
+        <!-- Hamburguesa: solo visible en móvil -->
+        <label for="menu-check" class="block sm:hidden text-[25px] cursor-pointer text-black">
+            <i class="fa fa-bars"></i>
+        </label>
+
+        <!-- Buscador -->
+        <div class="bg-green-light rounded-[20px] px-4 py-[5px] flex items-center
+                    order-last sm:order-none w-full lg:w-auto lg:[flex-grow:0.4]">
+            <i class="fa fa-search"></i>
+            <input type="text" placeholder="Encuentra tu libro aquí..."
+                   class="border-none bg-transparent p-[5px] w-full outline-none">
+            <span class="cursor-pointer">×</span>
+        </div>
+
+        <!-- Nav links: ocultos en móvil, toggle con checkbox, visibles en sm+ -->
+        <div class="hidden peer-checked:flex flex-col w-full text-center bg-purple-medium py-2.5
+                    sm:flex sm:flex-row sm:w-auto sm:text-left sm:bg-transparent sm:py-0">
+            <a href="tienda.html" class="text-black no-underline sm:ml-5 font-medium py-1 sm:py-0">
+                <i class="fa fa-book"></i> Compra online
+            </a>
+            <a href="#" class="text-black no-underline sm:ml-5 font-medium py-1 sm:py-0">
+                <i class="fa fa-user"></i> Mi Cuenta
+            </a>
+            <a href="#" class="text-black no-underline sm:ml-5 font-medium py-1 sm:py-0">
+                <i class="fa fa-phone"></i> Contacto
+            </a>
+        </div>
+    </nav>
+
+    <!-- MAIN -->
+    <main class="font-body">
+        <div class="grid grid-cols-1 lg:grid-cols-[1fr_300px] gap-5 px-10 py-[30px] max-w-[1400px] mx-auto">
+
+            <!-- Sección libros -->
+            <section>
+
+                <!-- Hero Banner -->
+                <div class="h-[300px] rounded-[45px] mb-[30px] flex justify-center items-center
+                            shadow-[0_10px_20px_rgba(0,0,0,0.1)]"
+                     style="background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)),
+                            url('../HTML_FIGMA-MarioValiente/heroImg.png');
+                            background-size: cover; background-position: center;">
+                    <div></div>
+                </div>
+
+                <!-- Novedades -->
+                <div class="bg-green-light p-5">
+                    <h3 class="font-heading bg-green-dark text-white text-center p-[10px] mb-5 tracking-[3px] m-0">
+                        REDESCUBRE A STEPHEN KING
+                    </h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 justify-items-center">
+                        <div><img src="../HTML_FIGMA-MarioValiente/it.png" alt="Libro" class="w-[150px] shadow-[0_4px_8px_rgba(0,0,0,0.2)]"></div>
+                        <div><img src="../HTML_FIGMA-MarioValiente/it.png" alt="Libro" class="w-[150px] shadow-[0_4px_8px_rgba(0,0,0,0.2)]"></div>
+                        <div><img src="../HTML_FIGMA-MarioValiente/it.png" alt="Libro" class="w-[150px] shadow-[0_4px_8px_rgba(0,0,0,0.2)]"></div>
+                        <div><img src="../HTML_FIGMA-MarioValiente/it.png" alt="Libro" class="w-[150px] shadow-[0_4px_8px_rgba(0,0,0,0.2)]"></div>
+                        <div><img src="../HTML_FIGMA-MarioValiente/it.png" alt="Libro" class="w-[150px] shadow-[0_4px_8px_rgba(0,0,0,0.2)]"></div>
+                        <div><img src="../HTML_FIGMA-MarioValiente/it.png" alt="Libro" class="w-[150px] shadow-[0_4px_8px_rgba(0,0,0,0.2)]"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Aside: buscador de tiendas -->
+            <aside class="flex flex-col gap-[15px] lg:w-[260px]">
+                <div class="bg-green-light rounded-[20px] px-4 py-[5px] flex items-center">
+                    <input type="text" placeholder="Busca tu tienda aquí"
+                           class="border-none bg-transparent p-[5px] w-full outline-none">
+                    <span class="cursor-pointer">×</span>
+                </div>
+                <div>
+                    <img src="../HTML_FIGMA-MarioValiente/mapaEspaña.png" alt="Mapa"
+                         class="w-full h-auto max-h-[180px] object-cover rounded-lg">
+                </div>
+                <div class="bg-green-light rounded-[10px] p-3">
+                    <ul class="list-none p-0 m-0">
+                        <li>La Cañada, Marbella. Málaga</li>
+                        <li>Vialia, Málaga</li>
+                        <li>Plaza Mayor, Málaga</li>
+                        <li>Nevada, Granada</li>
+                        <li>Miramar, Fuengirola. Málaga</li>
+                    </ul>
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-green-dark px-10 py-[25px] flex flex-col sm:flex-row justify-between items-center
+                   text-white gap-[15px] sm:gap-0 text-center sm:text-left">
+        <div>© Mario Valiente</div>
+        <div class="flex gap-[18px] text-[1.3rem] justify-center">
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-linkedin"></i>
+            <i class="fab fa-tiktok"></i>
+            <i class="fab fa-facebook"></i>
+        </div>
+        <div>Cookies - Políticas</div>
+    </footer>
+
+</body>
+</html>
